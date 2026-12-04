@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- экран 4:3 -->
+    <path
+        android:fillColor="#FF151826"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M28,32h52a4,4 0 0 1 4,4v37a4,4 0 0 1 -4,4H28a4,4 0 0 1 -4,-4V36a4,4 0 0 1 4,-4z" />
+
+    <!-- цветная половина: цветокоррекция -->
+    <path android:pathData="M54,36H78a2,2 0 0 1 2,2V71a2,2 0 0 1 -2,2H54z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="36"
+                android:endX="80"
+                android:endY="73"
+                android:type="linear">
+                <item android:color="#FFFF3D81" android:offset="0.0" />
+                <item android:color="#FFFFB800" android:offset="0.5" />
+                <item android:color="#FF00D4FF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- линия раздела -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,36V73" />
+
+    <!-- подставка -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M42,84H66" />
+</vector>
